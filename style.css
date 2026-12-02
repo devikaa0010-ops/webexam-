@@ -1,0 +1,49 @@
+
+head{
+    background-color:rgb(238, 240, 234);
+    padding:20px;
+    display:flex;
+
+
+}
+body{
+    background-color: rgb(138, 211, 189);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hero{
+    text-decoration: antiquewhite;
+    color: rgb(6, 18, 49);
+
+}
+
+.features{
+    display:grid;
+    grid-template-columns: repeat(3,ifr);
+    gap:20px;
+    padding: 10px;
+    text-align: justify;
+    text-decoration: dotted;
+
+}
+.card:hover{
+    transform: scale3d();
+    box-shadow: 0 5x 15x gray;
+}
+button{
+    cursor:pointer;
+    color: rgb(8, 4, 73);
+}
+footer{
+    color: rgb(41, 28, 3);
+    background: wheat;
+}
+@media(max-width=600px){
+    head{
+        font-display: flex column;
+    }
+    .features{
+        grid-template-columns: 1fr;
+    }
+    
+}
